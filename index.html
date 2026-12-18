@@ -1,0 +1,500 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para KEISYYY 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at bottom, #25104b 0%, #10051f 45%, #03020c 100%);
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* GALAXIA */
+
+#stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+    animation: twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle {
+    0%,100% {opacity: .2; transform: scale(.7);}
+    50% {opacity: 1; transform: scale(1.5);}
+}
+
+.nebula {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: .18;
+    pointer-events: none;
+}
+
+.n1 {
+    background: #a020f0;
+    top: 5%;
+    left: -180px;
+}
+
+.n2 {
+    background: #ff3fba;
+    bottom: 5%;
+    right: -180px;
+}
+
+.planet {
+    position: fixed;
+    border-radius: 50%;
+    z-index: 0;
+    opacity: .65;
+    animation: float 7s ease-in-out infinite;
+}
+
+.p1 {
+    width: 65px;
+    height: 65px;
+    top: 18%;
+    right: 9%;
+    background: radial-gradient(circle at 30% 30%, #ffb2e8, #a02a9d, #32105c);
+    box-shadow: 0 0 35px #b84aff;
+}
+
+.p2 {
+    width: 35px;
+    height: 35px;
+    bottom: 15%;
+    left: 8%;
+    background: radial-gradient(circle at 30% 30%, #a9dfff, #5745bc, #17104d);
+    box-shadow: 0 0 25px #7462ff;
+}
+
+@keyframes float {
+    50% {transform: translateY(-25px);}
+}
+
+/* CONTENIDO */
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: min(850px, 90%);
+    margin: auto;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.tag {
+    color: #e9aaff;
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 12vw, 110px);
+    color: #ffc9ef;
+    text-shadow: 0 0 15px #ed71e9, 0 0 45px #a83cff;
+}
+
+.subtitle {
+    color: #d6bce9;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin: 15px 0 35px;
+}
+
+.card {
+    background: rgba(255,255,255,.055);
+    border: 1px solid rgba(226,166,255,.25);
+    border-radius: 25px;
+    padding: 35px;
+    text-align: left;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 45px rgba(151,55,255,.12);
+}
+
+.card h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #f1baff;
+    font-size: 17px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.card p {
+    color: #eadcf5;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+    font-weight: 300;
+}
+
+.highlight {
+    color: #ffb9ec;
+    font-weight: 500;
+}
+
+.signature {
+    text-align: center;
+    color: #f7b7ef;
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    margin-top: 25px;
+}
+
+.divider {
+    width: 100px;
+    height: 2px;
+    margin: 30px auto;
+    background: linear-gradient(90deg, transparent, #e7a1ff, transparent);
+}
+
+/* BOTON */
+
+.reveal-btn {
+    margin-top: 40px;
+    padding: 17px 35px;
+    border: 1px solid #f6b4ff;
+    border-radius: 50px;
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    background: linear-gradient(120deg, #8c28c7, #d633a5);
+    box-shadow: 0 0 25px #a52dcb;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.reveal-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 45px #ed70e9;
+}
+
+/* REGALO */
+
+#gift {
+    display: none;
+    margin-top: 60px;
+    animation: appear 1.5s ease forwards;
+}
+
+@keyframes appear {
+    from {opacity: 0; transform: scale(.5);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+.heart-container {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.big-heart {
+    position: absolute;
+    font-size: 215px;
+    color: #ff54c8;
+    filter: drop-shadow(0 0 15px #ff39c5)
+            drop-shadow(0 0 35px #c72cff);
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%,100% {transform: scale(1);}
+    15% {transform: scale(1.12);}
+    30% {transform: scale(1);}
+    45% {transform: scale(1.08);}
+}
+
+.heart-name {
+    position: relative;
+    z-index: 3;
+    font-family: 'Great Vibes', cursive;
+    font-size: 49px;
+    color: white;
+    text-shadow: 0 0 15px #fff, 0 0 30px #ff7be0;
+}
+
+.gift-text {
+    color: #f6d7ff;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: rise linear forwards;
+}
+
+@keyframes rise {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.footer {
+    margin-top: 60px;
+    color: #a98dbd;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+@media(max-width:600px) {
+    .card {padding: 23px;}
+    .card p {font-size: 13px;}
+    .heart-container {transform: scale(.85);}
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+<div class="nebula n1"></div>
+<div class="nebula n2"></div>
+<div class="planet p1"></div>
+<div class="planet p2"></div>
+
+<main class="container">
+
+    <div class="tag">✦ UN PEQUEÑO UNIVERSO PARA TI ✦</div>
+
+    <h1>KEISYYY</h1>
+
+    <div class="subtitle">
+        PORQUE HASTA LAS ESTRELLAS MERECEN SONREÍR
+    </div>
+
+    <div class="card">
+
+        <h2>✧ UN MENSAJITO PARA TI ✧</h2>
+
+        <p>
+            Holaaa, Keisyyy. Sé que quizás ahora mismo no estés
+            pasando por uno de tus mejores momentos y que tal vez
+            tengas muchas cosas en tu cabecita. No sé exactamente
+            qué estará pasando por tu mente, pero hay algo que
+            quiero que sepas: <span class="highlight">no tienes que poder con todo siempre.</span>
+        </p>
+
+        <p>
+            A veces la vida tiene días bastante complicados.
+            Hay momentos en los que simplemente las cosas no salen
+            como esperamos, en los que todo parece pesar un poquito
+            más y hasta las personas que normalmente sonríen
+            terminan necesitando un momento para ellas mismas.
+            Y sabes qué, está bien.
+        </p>
+
+        <p>
+            No tienes que fingir que estás bien cuando no lo estás.
+            Tampoco tienes que esconder lo que sientes ni pensar
+            que llorar te hace menos fuerte. Tus sentimientos
+            importan y mereces darte tiempo para entenderlos.
+        </p>
+
+        <p>
+            Quiero recordarte que eres una personita que merece
+            muchísimas cosas bonitas. Mereces tranquilidad,
+            momentos que te hagan reír hasta que te duela la barriga,
+            personas que sepan escucharte y días en los que puedas
+            acostarte con una sonrisa sin tener ninguna preocupación.
+        </p>
+
+        <p>
+            Quizás hoy no sea el mejor día, pero eso no significa
+            que todos los días vayan a ser iguales. Todavía quedan
+            muchísimas experiencias bonitas por vivir, canciones
+            por descubrir, lugares por conocer y recuerdos que
+            todavía no sabes que algún día te harán sonreír.
+        </p>
+
+        <p>
+            Y por favor, nunca dudes de lo valiosa que eres.
+            No permitas que un momento difícil te haga olvidar
+            todas las cosas bonitas que hay en ti. Eres mucho
+            más que un mal día, mucho más que una preocupación
+            y muchísimo más que cualquier situación complicada.
+        </p>
+
+        <p>
+            Si hoy necesitas descansar, hazlo. Si necesitas
+            hablar, busca a alguien que te escuche. Si necesitas
+            distraerte un ratito, también está bien.
+            No tienes que resolver todo ahora mismo.
+        </p>
+
+        <p>
+            Me gustaría que, cuando termines de leer esto,
+            puedas regalarte aunque sea una pequeña sonrisa.
+            Porque aunque no pueda cambiar mágicamente lo que
+            estás sintiendo, sí quería hacerte llegar un
+            recordatorio de que mereces cariño, comprensión
+            y muchísima felicidad.
+        </p>
+
+        <p>
+            Así que levanta esa carita cuando puedas, Keisy.
+            Que todavía hay un universo entero de cosas bonitas
+            esperando por ti. Y recuerda que incluso las estrellas
+            necesitan de la oscuridad para poder brillar.
+        </p>
+
+        <div class="divider"></div>
+
+        <p style="text-align:center">
+            <span class="highlight">
+                No dejes que una noche difícil te haga olvidar
+                lo increíble que puede ser el amanecer. 💗
+            </span>
+        </p>
+
+        <div class="signature">
+            Con mucho cariño ✨
+        </div>
+
+    </div>
+
+    <button class="reveal-btn" onclick="revealGift()">
+        ✨ REVELAR MI REGALO ✨
+    </button>
+
+    <section id="gift">
+
+        <div class="tag">✦ UN REGALITO DEL UNIVERSO ✦</div>
+
+        <div class="heart-container">
+            <div class="big-heart">♥</div>
+            <div class="heart-name">Keisyyy</div>
+        </div>
+
+        <p class="gift-text">
+            Si pudiera guardar todas las cosas bonitas del universo
+            en un solo lugar, seguramente terminaría creando
+            algo así: un pequeño corazón lleno de luz,
+            brillitos y buenos deseos para ti.
+            <br><br>
+            Nunca olvides lo especial que eres.
+            Que nunca te falten motivos para sonreír
+            y que la vida te sorprenda con momentos
+            tan bonitos como las estrellas de esta galaxia.
+            <br><br>
+            ¡SONRÍE, KEISYYY! 💗🌌
+        </p>
+
+        <div class="signature">
+            Este pequeño universo es para ti.
+        </div>
+
+    </section>
+
+    <div class="footer">
+        MADE OF STARS ✦ MADE FOR KEISYYY
+    </div>
+
+</main>
+
+<script>
+
+// CREAR ESTRELLAS
+const stars = document.getElementById("stars");
+
+for(let i = 0; i < 180; i++) {
+    const star = document.createElement("div");
+    star.className = "star";
+
+    let size = Math.random() * 3 + 1;
+
+    star.style.width = size + "px";
+    star.style.height = size + "px";
+    star.style.left = Math.random() * 100 + "%";
+    star.style.top = Math.random() * 100 + "%";
+    star.style.animationDelay = Math.random() * 4 + "s";
+
+    stars.appendChild(star);
+}
+
+// CORAZONES FLOTANTES
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "floating-heart";
+
+    const emojis = ["💗", "💖", "💕", "💘", "✨", "💜"];
+
+    heart.innerHTML = emojis[
+        Math.floor(Math.random() * emojis.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+// REVELAR REGALO
+function revealGift() {
+
+    const gift = document.getElementById("gift");
+
+    gift.style.display = "block";
+
+    document.querySelector(".reveal-btn").style.display = "none";
+
+    // Lanzamiento inicial de corazones
+    for(let i = 0; i < 45; i++) {
+        setTimeout(createHeart, i * 100);
+    }
+
+    // Corazones continuos
+    setInterval(createHeart, 450);
+
+    gift.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+</script>
+
+</body>
+</html>
